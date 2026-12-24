@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "io.github.geocodingapidev/geocodingapi-mcp",
+  "description": "Forward geocoding, reverse geocoding, address autocomplete, and OpenStreetMap POI search with calibrated confidence.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/geocodingapidev/geocodingapi-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.geocodingapi.dev/mcp",
+      "headers": [
+        {
+          "name": "X-Api-Key",
+          "description": "GeocodingAPI.dev gapi_ key (https://www.geocodingapi.dev/dashboard)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
