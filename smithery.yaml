@@ -1,0 +1,18 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    required:
+      - geocodingApiKey
+    properties:
+      geocodingApiKey:
+        type: string
+        description: Your gapi_ API key from https://www.geocodingapi.dev/dashboard (100 calls/day free).
+  commandFunction: |-
+    (config) => ({
+      command: 'node',
+      args: ['./bin/geocodingapi-mcp.mjs'],
+      env: {
+        GEOCODING_API_KEY: config.geocodingApiKey
+      }
+    })
