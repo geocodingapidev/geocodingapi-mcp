@@ -1,0 +1,48 @@
+{
+  "name": "geocodingapi-mcp",
+  "version": "0.1.0",
+  "description": "Official Model Context Protocol (MCP) server for GeocodingAPI.dev — forward geocoding, reverse geocoding, address autocomplete, and OpenStreetMap POI search.",
+  "license": "MIT",
+  "author": "Abi Pal <abipal@geocodingapi.dev> (https://www.geocodingapi.dev)",
+  "homepage": "https://www.geocodingapi.dev/mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/geocodingapidev/geocodingapi-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/geocodingapidev/geocodingapi-mcp/issues"
+  },
+  "type": "module",
+  "main": "./src/server.mjs",
+  "bin": {
+    "geocodingapi-mcp": "./bin/geocodingapi-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "server.json",
+    "glama.json",
+    "smithery.yaml",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node ./bin/geocodingapi-mcp.mjs",
+    "test": "node --test ./test/server.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "geocoding",
+    "reverse-geocoding",
+    "autocomplete",
+    "openstreetmap",
+    "places",
+    "geospatial",
+    "geojson",
+    "geocodingapi"
+  ]
+}
